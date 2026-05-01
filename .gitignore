@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Data files and downloaded datasets
+data/
+*.csv
+*.zip
+*.tar
+*.gz
+*.pkl
+*.h5
+*.pth
+*.pt
+
+# Outputs and models
+outputs/
+models/
+checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
